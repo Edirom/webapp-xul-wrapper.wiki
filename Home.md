@@ -10,4 +10,4 @@ Package Identifier : jetty-port / stopport
 
 ## Misc.
 
-* Crating your own application you should also consider giving it a unique Bundle.identifier in the Info.plist file (OS X) and XXX (Win) in the format top-level-domain.domain.subdomain (e.g. de.edirom.online or com.institution.edition)
+* Creating your own application you should also consider giving it a unique Bundle.identifier in the Info.plist file (OS X) and XXX (Win) in the format top-level-domain.domain.subdomain (e.g. de.edirom.online or com.institution.edition)
